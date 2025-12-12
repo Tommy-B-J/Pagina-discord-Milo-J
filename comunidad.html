@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunidad - Portal Completo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fadeInUp { animation: fadeInUp 1s ease forwards; }
+
+    @keyframes pageChange {
+      0% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0px); }
+      50% { opacity: 0.5; transform: translateX(40px) scale(1.03); filter: blur(4px); }
+      100% { opacity: 0; transform: translateX(80px) scale(1.06); filter: blur(8px); }
+    }
+    .pageFade { animation: pageChange 0.6s ease-in-out; }
+  </style>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+    <nav class="fixed top-0 left-0 w-full bg-gray-900 text-white p-4 shadow-lg z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Comunidad</h1>
+      <div class="space-x-4 text-lg">
+        <a href="#inicio" class="hover:text-indigo-400 transition">Inicio</a>
+        <a href="#discord" class="hover:text-indigo-400 transition">Discord</a>
+        <a href="#normativas" class="hover:text-indigo-400 transition">Normativas</a>
+        <a href="#extras" class="hover:text-indigo-400 transition">Extras</a>
+      </div>
+    </div>
+  </nav>
+
+    <section id="inicio" class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-gradient-to-br from-indigo-600 to-purple-700 text-white">
+    <h1 class="text-6xl font-extrabold mb-4 fadeInUp">Comunidad Oficial</h1>
+    <p class="text-xl max-w-xl opacity-90 mb-6 fadeInUp">Explora nuestras reglas, únete al Discord y descubre páginas adicionales.</p>
+
+    <div class="flex gap-4 fadeInUp">
+      <a href="#discord" class="px-6 py-3 bg-white text-indigo-700 font-semibold rounded-xl shadow-xl hover:scale-110 transition-transform">Ir al Discord</a>
+      <a href="#normativas" class="px-6 py-3 bg-indigo-900 text-white font-semibold rounded-xl shadow-xl hover:scale-110 transition-transform">Ver Normativas</a>
+    </div>
+  </section>
+
+    <section id="discord" class="py-24 px-6 bg-white">
+    <div class="max-w-4xl mx-auto bg-gray-50 p-10 rounded-2xl shadow-xl fadeInUp">
+      <h2 class="text-4xl font-bold mb-4 text-center">Servidor de Discord</h2>
+      <p class="text-center text-lg mb-6">Nuestro Discord está dedicado a la comunidad de Milo J, donde compartimos música, noticias, edits y conversamos con fans de todo el mundo.</p>
+
+      <div class="flex justify-center gap-4">
+        <a href="https://discord.gg/atFem84xBN" target="_blank" class="px-8 py-3 bg-indigo-600 text-white text-lg font-semibold rounded-xl shadow hover:scale-110 transition">Unirse al Discord</a>
+        <a href="#extras" class="px-8 py-3 bg-purple-600 text-white text-lg font-semibold rounded-xl shadow hover:scale-110 transition">Extras</a>
+      </div>
+    </div>
+  </section>
+
+    <section id="normativas" class="py-24 px-6 bg-gray-100">
+    <div class="max-w-4xl mx-auto bg-white p-10 rounded-2xl shadow-xl fadeInUp">
+      <h2 class="text-4xl font-bold text-center mb-6">Normativas del Servidor</h2>
+
+      <ul class="space-y-4 text-lg">
+        <li><strong>1.</strong> Respeto absoluto entre todos los miembros.</li>
+        <li><strong>2.</strong> Prohibido el spam, flood o contenido inapropiado.</li>
+        <li><strong>3.</strong> Seguir siempre las instrucciones del staff.</li>
+        <li><strong>4.</strong> No compartir información personal.</li>
+        <li><strong>5.</strong> Mantener un ambiente sano, seguro y amigable.</li>
+        <li><strong>6.</strong> Sanciones aplicadas según la gravedad.</li>
+      </ul>
+
+      <div class="text-center mt-6">
+        <a href="#extras" class="px-8 py-3 bg-indigo-700 text-white text-lg font-semibold rounded-xl shadow hover:scale-110 transition">Ver más secciones</a>
+      </div>
+      </div>
+  </section>
+
+    <section id="extras" class="py-24 px-6 bg-white">
+    <div class="max-w-5xl mx-auto fadeInUp">
+      <h2 class="text-4xl font-bold text-center mb-6">Páginas Adicionales</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="p-6 bg-gray-50 rounded-2xl shadow hover:scale-105 transition cursor-pointer text-center">
+          <h3 class="text-2xl font-bold mb-2">
+            <a href="#pagina1" class="px-5 py-2 bg-indigo-600 text-white rounded-xl shadow hover:scale-110 transition inline-block">
+              Entrar
+            </a>
+          </h3>
+          <p>Mejores partes de canciones de Milo J: frases, barras y momentos icónicos.</p>
+        </div>
+
+                <div class="p-6 bg-gray-50 rounded-2xl shadow hover:scale-105 transition cursor-pointer text-center">
+          <h3 class="text-2xl font-bold mb-2">Página 2</h3>
+          <p class="text-lg font-semibold text-gray-700">PROXIMAMENTE...</p>
+        </div>
+
+                <div class="p-6 bg-gray-50 rounded-2xl shadow hover:scale-105 transition cursor-pointer text-center">
+          <h3 class="text-2xl font-bold mb-2">Página 3</h3>
+          <p class="text-lg font-semibold text-gray-700">PROXIMAMENTE...</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <section id="pagina1" class="bg-cover bg-center bg-fixed animate-pulse" style="background-image: url('https://picsum.photos/1600/900?random=1');">
+    <div class="py-24 px-6 bg-gradient-to-br from-purple-600 to-indigo-700 text-white/90 fadeInUp" style="background-blend-mode: overlay;">
+      <div class="max-w-4xl mx-auto bg-white bg-opacity-10 backdrop-blur p-10 rounded-2xl shadow-2xl space-y-10">
+
+        <h2 class="text-4xl font-extrabold text-center mb-6">Mejores Partes de Canciones de Milo J</h2>
+
+        <ul class="space-y-6 text-lg">
+          <li><strong>• "Milagrosa"</strong> – “Si no estoy contigo, ¿pa’ qué quiero abrigo?”</li>
+          <li><strong>• "Rara vez"</strong> – “Rara vez, pero cuando lo hago dejo marca.”</li>
+          <li><strong>• "Fruto"</strong> – “Yo no busco destacar, solo busco estar en paz.”</li>
+          <li><strong>• "M.A.I"</strong> – “No soy bueno con palabras, pero siento demasiado.”</li>
+          <li><strong>• "S.A.D"</strong> – “A veces me pierdo, pero sé que vuelvo.”</li>
+          <li><strong>• "Penas"</strong> – “Las penas que cargo no pesan si estás.”</li>
+          <li><strong>• "Toy en el club"</strong> – “Toy en el club, pero pensando en vos.”</li>
+          <li><strong>• "No me importe na"</strong> – “No me importa na', mientras estés acá.”</li>
+          <li><strong>• "Dispara***"</strong> – “Si pudieras ver lo que siento, te asustarías.”</li>
+          <li><strong>• "Condiciones"</strong> – “No quiero más nada que lo que vos me das.”</li>
+          <li><strong>• "Tu corazón"</strong> – “Tu corazón es un lugar al que siempre quiero volver.”</li>
+          <li><strong>• "Al borde"</strong> – “Me encontraste cuando estaba al borde de soltarlo todo.”</li>
+        </ul>
+
+        <div class="text-center mt-8">
+          <a href="#extras" class="px-10 py-4 bg-indigo-900 text-white text-lg font-bold rounded-2xl shadow-xl hover:scale-125 hover:bg-indigo-800 transition">Volver</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <footer class="text-center py-6 bg-gray-900 text-gray-300">
+    <p>Comunidad Oficial © 2025</p>
+  </footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault(); // Evita el salto inmediato
+    const targetId = link.getAttribute('href');
+    const targetSection = document.querySelector(targetId);
+
+    // 1. Aplica la animación de salida a todo el cuerpo
+    document.body.classList.add('pageFade');
+
+    // 2. Espera a que la animación termine (600ms)
+    setTimeout(() => {
+        // 3. Quita la animación
+        document.body.classList.remove('pageFade');
+        
+        // 4. Haz el desplazamiento (scroll) real
+        if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    }, 600);
+  });
+});
+</script>
+
+</body>
+</html>
